@@ -4,7 +4,7 @@ from google import genai
 load_dotenv()
 client = genai.Client()
 
-filename = filename = "example.py" #or file  path
+filename = "example.py" #or file  path
 
 
 with open(filename, "r") as f:
