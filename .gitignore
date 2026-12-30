@@ -1,0 +1,15 @@
+# Secret API keys
+.env
+basics of api.py
+chating.py
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# VS Code settings
+.vscode/
